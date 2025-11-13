@@ -1,0 +1,157 @@
+@media (max-width: 1100px) {
+  #kontainer {
+    grid-template-columns: 1fr;
+  }
+  main {
+    flex-direction: column;
+  }
+}
+@media (max-width: 768px) {
+  #kontainer {
+    grid-template-columns: 1fr;
+  }
+  main {
+    flex-direction: column;
+  }
+}
+
+@media (max-width: 480px) {
+  main {
+    flex-direction: column;
+  }
+  #kontainer {
+    grid-template-columns: 1fr;
+    padding: 0 10px;
+  }
+
+  .form-container {
+    overflow: auto;
+    max-height: 50vh;
+  }
+}
+
+main {
+  display: flex;
+  justify-content: space-evenly;
+}
+
+/* ! Style form-catatan */
+
+/* style FOOTER */
+
+footer {
+  background-color: #f8f9fa;
+  padding: 10px;
+  text-align: center;
+  position: fixed;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  color: #007bff;
+  font-family: "Handlee", cursive;
+}
+
+@media screen and (max-width: 768px) {
+  footer {
+    font-size: 14px;
+  }
+}
+
+@media screen and (max-width: 576px) {
+  footer {
+    font-size: 12px;
+  }
+}
+
+/* Sy=tyle headder */
+
+header {
+  display: flex;
+  justify-content: space-evenly;
+  padding: 30px;
+  background: linear-gradient(to right, #007bff, #00bfff);
+  font-family: "Handlee", cursive;
+  color: white;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+}
+
+header h2 {
+  margin-right: 20px; /* Atur margin kanan */
+}
+
+filter-tampilan-catatan {
+  margin-left: 300px; /* Atur margin kiri */
+}
+
+main {
+  margin-top: 200px;
+  margin-bottom: 80px;
+}
+
+div-filter {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+  margin-right: 50px;
+  background-color: #f8f9fa;
+  border-radius: 5px;
+  color: #333;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+@media screen and (max-width: 900px) {
+  header {
+    flex-direction: column;
+  }
+
+  main {
+    margin-top: 230px;
+  }
+
+  filter-tampilan-catatan {
+    margin-left: 0px; /* Atur margin kiri */
+  }
+}
+
+@media screen and (max-width: 600px) {
+  main {
+    margin-top: 300px;
+  }
+  div-filter {
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  div-filter button {
+    margin-top: 20px;
+  }
+}
+
+.swal2-popup {
+  background-color: #3498db; /* Warna latar belakang biru */
+  color: #ffffff;
+}
+
+.swal2-title {
+  border-bottom: 1px solid #36ce43;
+}
+
+.swal2-confirm.swal2-styled {
+  background-color: #4caf50;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 5px;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.swal2-confirm.swal2-styled:hover {
+  background-color: #388e3c; /* Warna latar belakang saat dihover */
+}
